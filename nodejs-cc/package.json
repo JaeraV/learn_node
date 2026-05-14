@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-cc",
+  "version": "1.0.0",
+  "description": "Node.js crash course code",
+  "license": "MIT",
+  "author": "jeiV",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

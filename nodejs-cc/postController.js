@@ -1,0 +1,8 @@
+const post = [
+    {id: 1, title: 'Post One'},
+    {id: 1, title: 'Post One'},
+];
+
+const getPosts = () => post;
+
+export default getPosts;
